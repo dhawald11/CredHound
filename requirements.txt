@@ -1,0 +1,6 @@
+boto3>=1.26.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+PyGithub>=2.1.1
+rich>=13.0.0
+click>=8.1.0
